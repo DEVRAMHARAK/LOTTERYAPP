@@ -1,0 +1,27 @@
+{
+  "name": "lotteryapp",
+  "version": "1.0.0",
+  "description": "Master Unified Lottery Suite Pro - A comprehensive lottery management and analysis application",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DEVRAMHARAK/LOTTERYAPP.git"
+  },
+  "keywords": [
+    "lottery",
+    "analytics",
+    "vercel"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DEVRAMHARAK/LOTTERYAPP/issues"
+  },
+  "homepage": "https://github.com/DEVRAMHARAK/LOTTERYAPP#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
